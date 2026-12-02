@@ -1,12 +1,12 @@
-# 🍽️ Recipe Book
+# Recipe Book
 
 A responsive Recipe Book web application built with React and TypeScript that allows users to explore, filter, favourite and add recipes through an interactive and responsive interface.
 
-## 🔗 Live Link
+## Live Link
 
 [Recipe Book – Live Demo](https://recipe-book-brown-six.vercel.app)
 
-## 📸 Screenshots
+## Screenshots
 
 ### Desktop View
 
@@ -24,7 +24,7 @@ A responsive Recipe Book web application built with React and TypeScript that al
 <img width="110" height="97" alt="LightMode_Desktop_Details" src="https://github.com/user-attachments/assets/954f8b71-7bd2-4517-87ae-c7102632b266" />
 <img width="110" height="97" alt="DarkMode_Desktop_Details" src="https://github.com/user-attachments/assets/81a352b3-3817-43e6-8944-93098414f7dc" />
 
-## ✨ Features
+## Features
 
 - Browse and explore recipes.
 - Filter recipes by category.
@@ -41,7 +41,7 @@ A responsive Recipe Book web application built with React and TypeScript that al
 - Navigation using React Router.
 - Custom 404 Not Found page.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - React
 - TypeScript
@@ -52,7 +52,7 @@ A responsive Recipe Book web application built with React and TypeScript that al
 - Vite
 - Git & GitHub
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 ### Prerequisites
 
@@ -93,7 +93,7 @@ A responsive Recipe Book web application built with React and TypeScript that al
 
 6. Open the URL provided by Vite in your browser.
 
-## 📚 What I Learned in Each Phase
+## What I Learned in Each Phase
 
 ### Phase 1 – Fundamentals
 Learned the fundamentals of web development, including HTML, CSS and JavaScript basics.
@@ -124,7 +124,7 @@ Cleaned up the application, configured environment variables, verified the produ
 
 ---
 
-## 👩‍💻 Developer
+## Developer
 
 **Padma Shree A**  
 B.Tech – Information Technology
